@@ -7,7 +7,7 @@ Working at [All Purpose](https://allpurpose.com/) as Cofounder & CPO.
 
 ### Previously
 
-Head of AI Agents @ Palantir oversaw product for:
+Head of AI Agent Product @ Palantir oversaw product for:
   - AI Agent Product & Infrastructure
   - Palantir MCPs
   - Model Asset - Including model training in authoring and Jupyter Notebooks, external model connections, container based models, automatic deployment to pipelines and live deployments.   
